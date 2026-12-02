@@ -488,12 +488,12 @@ vertical-align: middle;
 <li>In the first, the water is treated explicitly: water molecules are simulated. The organisation of the ions is encoded in their pair correlation function.</li>
 <li>In the second, the water is treated implicitly: no water molecule is simulated, but the dielectric permittivity of the medium can be modified. The effect on the organisation of the ions is investigated; the goal is to find whether the organisation of the ions in the explicit solvent can be reproduced.</li>
 </ul>
-<p>Examples LAMMPS scripts are provided for the <a href="/home/vdemery/Documents/Enseignement/2026-2027/S1/Water Physics II/LAMMPS/Tutorial/ions_explicit.zip">explicit solvent</a> and for the <a href="/home/vdemery/Documents/Enseignement/2026-2027/S1/Water Physics II/LAMMPS/Tutorial/ions_implicit.zip">implicit solvent</a>.</p>
+<p>Examples LAMMPS scripts are provided for the <a href="ions_explicit.zip">explicit solvent</a> and for the <a href="ions_implicit.zip">implicit solvent</a>.</p>
 <p>You can first run the provided scripts before understanding what they do and changing the parameters.</p>
 <p>Once this is done, you can investigate look at the pair correlation function, or radial distribution function (RDF) of the ions for the explicit and implicit solvent. Is there a permittivity that allows the implicit solvent to reproduce the RDF of the explicit solvent? How does it evolve with the ionic concentration? You can also look at the RDF between ions and oxygen or hydrogen atoms to see whether the water molecules are oriented around the ions.</p>
 <h1 id="ionic-transport-through-a-charged-membrane">Ionic transport through a charged membrane</h1>
 <p>In the second part, we investigate the transport of ions through a charged membrane. In the initial state, all the ions are on one side of the membrane.</p>
-<p>The exemple script is <a href="/home/vdemery/Documents/Enseignement/2026-2027/S1/Water Physics II/LAMMPS/Tutorial/membrane.zip">here</a>.</p>
+<p>The exemple script is <a href="membrane.zip">here</a>.</p>
 <p>You can monitor the number of ions crossing the membrane using the <code>thermo</code> command, has explained in <a href="https://lammpstutorials.github.io/sphinx/build/html/tutorial1/lennard-jones-fluid.html">the first tutorial</a>. Then you can investigate the dependence of the transport properties on the concentration of ions and on the charge and porosity of the membrane.</p>
 </body>
 </html>
